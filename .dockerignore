@@ -1,0 +1,10 @@
+Input data/
+Screenshots/
+.claude/
+.git/
+.gitignore
+README.md
+*.Rproj
+.Rhistory
+.RData
+test*.R
